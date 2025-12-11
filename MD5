@@ -1,0 +1,12 @@
+adf7c14dbf879549b48835b3406a60e6 *DESCRIPTION
+b67e31ee9156f54a6ef497c3ebf6e36b *NAMESPACE
+6ac2e2eca63648ecac2ea4eaf268d9f2 *R/impermanent_loss.R
+ff64ab618e8355b72317bab5bb8da476 *README.md
+6233799e773a301817373799066551f1 *build/vignette.rds
+7eafe91de96b3c7c0e04d0d8e32ee4d0 *inst/doc/introduction.R
+75c2e21018be516d875ce2382b8c1404 *inst/doc/introduction.Rmd
+ad601f97257eb466bff13853d2722050 *inst/doc/introduction.html
+5e8d3450f8bd659eca0fd2e291402e13 *man/impermanent_loss.Rd
+27be66a92de0b94c957a0f7b01d5fef2 *tests/testthat.R
+c14b1ba2435a93357126aa080076d17f *tests/testthat/test-impermanent_loss.R
+75c2e21018be516d875ce2382b8c1404 *vignettes/introduction.Rmd
